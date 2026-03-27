@@ -1,0 +1,20 @@
+{
+  "demo": {
+    "description": "Fast trigger for live demo, lower thresholds.",
+    "connect_threshold": 5,
+    "loop_threshold": 6,
+    "window_seconds": 20,
+    "alert_cooldown_seconds": 5,
+    "exclude_comm": "systemd-oomd,irqbalance,gnome-terminal-",
+    "enable_ssl_uprobes": true
+  },
+  "production": {
+    "description": "Lower false positives for longer background monitoring.",
+    "connect_threshold": 30,
+    "loop_threshold": 40,
+    "window_seconds": 10,
+    "alert_cooldown_seconds": 15,
+    "exclude_comm": "systemd-oomd,irqbalance",
+    "enable_ssl_uprobes": true
+  }
+}
